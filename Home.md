@@ -1,3 +1,6 @@
+[PIC16F690](http://ww1.microchip.com/downloads/en/devicedoc/41262a.pdf)
+
+
 [DIRECTIVAS](http://perso.wanadoo.es/pictob/directivas_mpasm.htm)
 
 [INSTRUCTION SET](http://technology.niagarac.on.ca/staff/mboldin/18F_Instruction_Set/)
