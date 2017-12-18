@@ -1,4 +1,5 @@
 [INSTRUCTION SET](http://technology.niagarac.on.ca/staff/mboldin/18F_Instruction_Set/)
+[16F INSTRUCTION](http://www.piclist.com/images/www/hobby_elec/e_pic3_1.htm)
 
 
 [flowchart](https://www.draw.io/)[CLOUD](https://drive.google.com/drive/folders/0B0PuVXjSwea5LVpRLVgydXpLREE)
